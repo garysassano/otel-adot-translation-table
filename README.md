@@ -1,5 +1,8 @@
 # otel-adot-translation-table
 
+> [!IMPORTANT]
+> This repository has been consolidated and expanded into [garysassano/knowledge-aws](https://github.com/garysassano/knowledge-aws) under [topics/otel-adot/](https://github.com/garysassano/knowledge-aws/tree/main/topics/otel-adot) and archived. All future updates and daily AWS OpenTelemetry/ADOT announcement tracking happen there.
+
 This repository provides a mapping between OpenTelemetry (OTel) components and their corresponding AWS Distro for OpenTelemetry (ADOT) implementations.
 
 ## Component Mappings
